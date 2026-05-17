@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff0f5;
+}
+
+/* HEADER */
+header {
+    background: #ff4d8d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+header input {
+    margin-top: 10px;
+    padding: 8px;
+    width: 80%;
+    border: none;
+    border-radius: 5px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 10px;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(to right, #ff4d8d, #ff85a2);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* PRODUK */
+.produk {
+    padding: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 produk sejajar */
+    gap: 12px;
+    padding: 10px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;        /* ukuran pas kayak Shopee */
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* DISKON */
+.diskon {
+    position: absolute;
+    background: #ff4d8d;
+    color: white;
+    padding: 3px 6px;
+    font-size: 12px;
+}
+
+/* HARGA */
+.harga {
+    margin: 5px 0;
+}
+
+.lama {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 12px;
+}
+
+.baru {
+    color: #ff4d8d;
+    font-weight: bold;
+}
+
+/* INFO */
+.info {
+    font-size: 12px;
+}
+
+/* ONGKIR */
+.ongkir {
+    font-size: 11px;
+    color: green;
+}
+
+/* BUTTON PRODUK */
+.card a {
+    display: block;
+    margin-top: 5px;
+    background: #ff4d8d;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* JASA */
+.jasa {
+    background: white;
+    margin-top: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* BUTTON WA */
+.btn {
+    display: inline-block;
+    background: #ff4d8d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}

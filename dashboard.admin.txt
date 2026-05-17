@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kesyania Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav class="navbar">
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#permak">Permak</a>
+    </div>
+</nav>
+<!-- HOME -->
+<section id="home" class="home">
+    <h1>Kesyania Fashion</h1>
+    <p>Toko Baju Stylish & Custom ✂️</p>
+</section>
+
+<!-- BANNER -->
+<section class="banner">
+    <h1>Diskon Besar!</h1>
+    <p>Belanja hemat & bisa custom baju</p>
+</section>
+
+<!-- PRODUK -->
+<section class="produk">
+    <h3>Produk Pilihan</h3>
+    <!-- SHOP -->
+<section id="shop" class="shop">
+    <h2>Produk Kami</h2>
+    <div class="grid">
+
+        <div class="card">
+            <span class="diskon">-50%</span>
+            <img src="elegan.png">
+            <p>Dress Elegan</p>
+            <div class="harga">
+                <span class="lama">Rp 315.000</span>
+                <span class="baru">Rp 156.000</span>
+            </div>
+            <div class="info">⭐ 4.8 | 80 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Dress Elegan">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-50%</span>
+            <img src="kemeja.png">
+            <p>Kemeja Wanita</p>
+            <div class="harga">
+                <span class="lama">Rp 120.000</span>
+                <span class="baru">Rp 60.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 206 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Kemeja">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-20%</span>
+            <img src="snowdrop.png">
+            <p>Snowdrop dress</p>
+            <div class="harga">
+                <span class="lama">Rp 170.000</span>
+                <span class="baru">Rp 85.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 206 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Snowdrop Dress">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-5%</span>
+            <img src="cassandra dress.png">
+            <p>Cassandra dress</p>
+            <div class="harga">
+                <span class="lama">Rp 189.000</span>
+                <span class="baru">Rp 179.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 105 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Cassandra Dress">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon"></span>
+            <img src="duyung serut dress.png">
+            <p>Duyung Serut Dress</p>
+            <div class="harga">
+                <span class="baru">Rp 69.999</span>
+            </div>
+            <div class="info">⭐ 4.7 | 105 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Duyung Serut">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon"></span>
+            <img src="gamis simpel.png">
+            <p>Simpel Gamis</p>
+            <div class="harga">
+                <span class="baru">Rp 46.999</span>
+            </div>
+            <div class="info">⭐ 4.3 | 110 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Simpel Gamis">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-39%</span>
+            <img src="midi dres rika.png">
+            <p>Rika Midi Dress</p>
+            <div class="harga">
+                <span class="lama">Rp 99.000</span>
+                <span class="baru">Rp 60.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 178 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Rika Mini Dres">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-48%</span>
+            <img src="mazaya dress.png">
+            <p>Mazaya Dres Gamis</p>
+            <div class="harga">
+                <span class="lama">Rp 120.000</span>
+                <span class="baru">Rp 95.000</span>
+            </div>
+            <div class="info">⭐ 4.8 | 262 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Mazaya Dres">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-48%</span>
+            <img src="dress outer polos.png">
+            <p>Dres Outer Polos</p>
+            <div class="harga">
+                <span class="baru">Rp 261.000</span>
+            </div>
+            <div class="info">⭐ 4.8 | 234 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order dress outer polos">Beli</a>
+        </div>
+    </div>
+</section>
+<!-- PERMAK -->
+<section id="permak" class="permak">
+    <h2>Jasa Jahit & Permak</h2>
+
+    <form>
+        <input type="text" placeholder="Nama"><br>
+        <input type="text" placeholder="Lingkar Dada"><br>
+        <input type="text" placeholder="Panjang Baju"><br>
+        <input type="text" placeholder="Lingkar Pinggang"><br>
+        <input type="text" placeholder="Lingkar Lengan"><br>
+
+        <a href="https://wa.me/6281234567890" class="btn">
+            Kirim ke WhatsApp
+        </a>
+    </form>
+</section>
+
+<!-- JASA JAHIT -->
+<section class="jasa">
+    <h3>Jasa Jahit & Permak ✂️</h3>
+    <p>Mau bikin baju sendiri? Atau permak? Langsung chat kami!</p>
+
+    <div class="jasa-box">
+        <p>✔ Jahit baju custom</p>
+        <p>✔ Permak baju</p>
+        <p>✔ Bisa kirim desain sendiri</p>
+    </div>
+
+    <a href="https://wa.me/6282358693505?text=Saya ingin jahit/permak baju" class="btn">
+        Chat WhatsApp
+    </a>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kesyania Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav class="navbar">
+    <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#permak">Permak</a>
+    </div>
+</nav>
+<!-- HOME -->
+ <div id="home" class="page active">
+  <h1>Kesyania Fashion</h1>
+  <button onclick="showPage('adminLogin')">Admin</button>
+  <button onclick="showPage('shop')">Customer</button>
+</div>
+<!-- ADMIN LOGIN -->
+<div id="adminLogin" class="page">
+  <h2>Login Admin</h2>
+  <input type="password" id="adminPass" placeholder="Masukkan Password">
+  <button onclick="loginAdmin()">Masuk</button>
+  <p id="error"></p>
+</div>
+<!-- ADMIN DASHBOARD -->
+<div id="admin" class="page">
+  <h2>Dashboard Admin</h2>
+  <p>Data pesanan (sementara kosong)</p>
+  <button onclick="showPage('home')">Kembali</button>
+</div>
+<section id="home" class="home">
+    <p>Toko Baju Stylish & Custom ✂️</p>
+</section>
+<!-- BANNER -->
+<section class="banner">
+    <h1>Diskon Besar!</h1>
+    <p>Belanja hemat & bisa custom baju</p>
+</section>
+
+<!-- PRODUK -->
+<section class="produk">
+    <h3>Produk Pilihan</h3>
+    <!-- SHOP -->
+<section id="shop" class="shop">
+    <h2>Produk Kami</h2>
+    <div class="grid">
+
+        <div class="card">
+            <span class="diskon">-50%</span>
+            <img src="elegan.png">
+            <p>Dress Elegan</p>
+            <div class="harga">
+                <span class="lama">Rp 315.000</span>
+                <span class="baru">Rp 156.000</span>
+            </div>
+            <div class="info">⭐ 4.8 | 80 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Dress Elegan">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-50%</span>
+            <img src="kemeja.png">
+            <p>Kemeja Wanita</p>
+            <div class="harga">
+                <span class="lama">Rp 120.000</span>
+                <span class="baru">Rp 60.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 206 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Kemeja">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-20%</span>
+            <img src="snowdrop.png">
+            <p>Snowdrop dress</p>
+            <div class="harga">
+                <span class="lama">Rp 170.000</span>
+                <span class="baru">Rp 85.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 206 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Snowdrop Dress">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-5%</span>
+            <img src="cassandra dress.png">
+            <p>Cassandra dress</p>
+            <div class="harga">
+                <span class="lama">Rp 189.000</span>
+                <span class="baru">Rp 179.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 105 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Cassandra Dress">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon"></span>
+            <img src="duyung serut dress.png">
+            <p>Duyung Serut Dress</p>
+            <div class="harga">
+                <span class="baru">Rp 69.999</span>
+            </div>
+            <div class="info">⭐ 4.7 | 105 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Duyung Serut">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon"></span>
+            <img src="gamis simpel.png">
+            <p>Simpel Gamis</p>
+            <div class="harga">
+                <span class="baru">Rp 46.999</span>
+            </div>
+            <div class="info">⭐ 4.3 | 110 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Simpel Gamis">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-39%</span>
+            <img src="midi dres rika.png">
+            <p>Rika Midi Dress</p>
+            <div class="harga">
+                <span class="lama">Rp 99.000</span>
+                <span class="baru">Rp 60.000</span>
+            </div>
+            <div class="info">⭐ 4.7 | 178 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Rika Mini Dres">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-48%</span>
+            <img src="mazaya dress.png">
+            <p>Mazaya Dres Gamis</p>
+            <div class="harga">
+                <span class="lama">Rp 120.000</span>
+                <span class="baru">Rp 95.000</span>
+            </div>
+            <div class="info">⭐ 4.8 | 262 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order Mazaya Dres">Beli</a>
+        </div>
+        <div class="card">
+            <span class="diskon">-48%</span>
+            <img src="dress outer polos.png">
+            <p>Dres Outer Polos</p>
+            <div class="harga">
+                <span class="baru">Rp 261.000</span>
+            </div>
+            <div class="info">⭐ 4.8 | 234 terjual</div>
+            <div class="ongkir">Gratis Ongkir</div>
+            <a href="https://wa.me/6282358693505?text=Order dress outer polos">Beli</a>
+        </div>
+    </div>
+</section>
+<!-- PERMAK -->
+<section id="permak" class="permak">
+    <h2>Jasa Jahit & Permak</h2>
+
+    <form>
+        <input type="text" placeholder="Nama"><br>
+        <input type="text" placeholder="Lingkar Dada"><br>
+        <input type="text" placeholder="Panjang Baju"><br>
+        <input type="text" placeholder="Lingkar Pinggang"><br>
+        <input type="text" placeholder="Lingkar Lengan"><br>
+
+        <a href="https://wa.me/6281234567890" class="btn">
+            Kirim ke WhatsApp
+        </a>
+    </form>
+</section>
+
+<!-- JASA JAHIT -->
+<section class="jasa">
+    <h3>Jasa Jahit & Permak ✂️</h3>
+    <p>Mau bikin baju sendiri? Atau permak? Langsung chat kami!</p>
+
+    <div class="jasa-box">
+        <p>✔ Jahit baju custom</p>
+        <p>✔ Permak baju</p>
+        <p>✔ Bisa kirim desain sendiri</p>
+    </div>
+
+    <a href="https://wa.me/6282358693505?text=Saya ingin jahit/permak baju" class="btn">
+        Chat WhatsApp
+    </a>
+</section>
+
+</body>
+</html>
